@@ -1,5 +1,6 @@
 
 import './App.css'
+import About from './components/about'
 import Find from './components/Find'
 import Location from './components/location'
 import Navbar from './components/Navbar'
@@ -28,6 +29,9 @@ function App() {
       </div>
       <div className='px-16'>
         <ShowMe/>
+      </div>
+      <div>
+        <About/>
       </div>
     </div>
       

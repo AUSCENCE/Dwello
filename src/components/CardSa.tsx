@@ -1,8 +1,5 @@
-type Props {
-    icon: string;
-    content: string;
-}
-const CardSa = ({}:Props)=>{
+
+const CardSa = ()=>{
     return(
         <>
             <div className="card w-full bg-base-100 card-md shadow-sm">

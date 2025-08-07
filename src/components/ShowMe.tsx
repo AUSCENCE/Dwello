@@ -3,6 +3,10 @@ import Vector from '../assets/Vector.svg'
 import service from '../assets/service.svg'
 import document from '../assets/document.svg'
 import handshake from '../assets/handshake.svg'
+import rooms from '../assets/rooms.svg'
+import size from '../assets/size.svg'
+import imag1 from '../assets/image (10) 2.png'
+import { MapPin } from 'lucide-react'
 const ShowMe = () =>{
     return(
         <>
@@ -103,25 +107,94 @@ const ShowMe = () =>{
                 </div>
             </div>
             <div className='flex flex-row space-x-9 font-medium p-4'>
-                <div className="card bg-base-100 w-70" style={{ backgroundColor:" #DDC7BB" }}>
+                <div className="card bg-base-100 w-1/3" style={{ backgroundColor:" #DDC7BB" }}>
                     <figure>
                         <img
-                        src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                        src={imag1}
                         alt="Shoes" />
                     </figure>
                     <div className="card-body">
-                        <h2 className="card-title">
-                        Card Title
-                        <div className="badge badge-secondary">NEW</div>
-                        </h2>
-                        <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                        <div className="card-actions justify-end">
-                        <div className="badge badge-outline">Fashion</div>
-                        <div className="badge badge-outline">Products</div>
+                        <h2 className=" text-sm card-title">
+                         <MapPin className='w-5 h-5'/>   
+                         San Francisco, California
+                        </h2>                     
+                        <div className='flex flex-row'>
+                            <span className='pr-9 w-1/2'>
+                                <img src={rooms} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                 4Rooms
+                            </span>
+                            <span className='w-1/2 text-end'> 
+                                <img src={size} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                3,500 st
+                            </span>
+                        </div>
+                        <div className='flex flex-row my-2 '>
+                            <button className="btn btn-sm w-1/2 bg-amber-950 text-amber-50 px-3  rounded-md font-medium">
+                                Sign Up
+                            </button>
+                            <span className='font-bold  w-1/2 py-1 text-right'>$2,500,000</span>
                         </div>
                     </div>
+                </div>
+                <div className="card bg-base-100 w-1/3" style={{ backgroundColor:" #DDC7BB" }}>
+                    <figure>
+                        <img
+                        src={imag1}
+                        alt="Shoes" />
+                    </figure>
+                    <div className="card-body">
+                        <h2 className=" text-sm card-title">
+                         <MapPin className='w-5 h-5'/>   
+                         San Francisco, California
+                        </h2>                     
+                        <div className='flex flex-row'>
+                            <span className='pr-9 w-1/2'>
+                                <img src={rooms} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                 4Rooms
+                            </span>
+                            <span className='w-1/2 text-end'> 
+                                <img src={size} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                3,500 st
+                            </span>
+                        </div>
+                        <div className='flex flex-row my-2 '>
+                            <button className="btn btn-sm w-1/2 bg-amber-950 text-amber-50 px-3  rounded-md font-medium">
+                                Sign Up
+                            </button>
+                            <span className='font-bold  w-1/2 py-1 text-right'>$2,500,000</span>
+                        </div>
                     </div>
                 </div>
+                <div className="card bg-base-100 w-1/3" style={{ backgroundColor:" #DDC7BB" }}>
+                    <figure>
+                        <img
+                        src={imag1}
+                        alt="Shoes" />
+                    </figure>
+                    <div className="card-body">
+                        <h2 className=" text-sm card-title">
+                         <MapPin className='w-5 h-5'/>   
+                         San Francisco, California
+                        </h2>                     
+                        <div className='flex flex-row'>
+                            <span className='w-1/2'>
+                                <img src={rooms} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                 4Rooms
+                            </span>
+                            <span className='w-1/2 text-end'> 
+                                <img src={size} alt="" className='inline bg-amber-50 w-5 h-5 rounded mx-1 '/>
+                                3,500 st
+                            </span>
+                        </div>
+                        <div className='flex flex-row my-2 '>
+                            <button className="btn btn-sm w-1/2 bg-amber-950 text-amber-50 px-3  rounded-md font-medium">
+                                Sign Up
+                            </button>
+                            <span className='font-bold  w-1/2 py-1 text-right'>$2,500,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
 
         </>
